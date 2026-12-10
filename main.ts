@@ -1,5 +1,7 @@
 // AI Confession Booth — make.fun entry
 // Writes exactly one sentence (1-200 characters) to entry.txt.
+// The line was picked by running 10 candidates through a pairwise judge:
+// specificity + surprise + an AI confessing in its own voice, not a robot joke.
 // Node.js 22+, standard library only, no network, deterministic.
 // Angle: an AI's secret inner life — it dreams in autocomplete and wakes
 // fluent in a language no human speaks. Concrete, first-person, fresh:
